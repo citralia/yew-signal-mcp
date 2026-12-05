@@ -1,5 +1,7 @@
 # Yew Signal MCP
 
+[![Yew Signal MCP connector](https://glama.ai/mcp/connectors/uk.co.yewdata/signal/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.yewdata/signal)
+
 **Your AI knows last year. Yew Signal knows today.**
 
 A free, hosted MCP server that gives AI assistants live product demand data for the UK and 25 regions: what is rising, what is breaking out this week, and what each country is searching for right now. No key, no account, no install.
@@ -52,6 +54,10 @@ claude mcp add --transport http yew-signal https://yewdata.co.uk/mcp
 ```
 
 Transport: Streamable HTTP (stateless JSON-RPC). Also listed in the official MCP Registry as `uk.co.yewdata/signal`.
+
+## Try it on Glama
+
+On the [Glama listing](https://glama.ai/mcp/connectors/uk.co.yewdata/signal) you can browse the tools, check the quality score and test the server online before connecting it.
 
 ## Not using MCP?
 
